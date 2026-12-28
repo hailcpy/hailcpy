@@ -1,6 +1,6 @@
-## hey, i'm aditya 👋
+## Hey, I'm aditya 👋
 
-full-stack AI engineer, 4+ years. shipped agentic systems in production - enterprise automation in finance and AI-driven SOC in cybersecurity.
+Senior engineer, 4+ years. shipped agentic systems in production - enterprise automation in finance and AI-driven SOC in cybersecurity.
 
 > **bftools** — reverse-engineered EA's Battlefield protocols to build a server management + analytics platform.
 
