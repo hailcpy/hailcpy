@@ -1,4 +1,4 @@
-## Hey, I'm aditya 👋
+## Hey, I'm Aditya 👋
 
 Senior engineer, 4+ years. shipped agentic systems in production - enterprise automation in finance and AI-driven SOC in cybersecurity.
 
